@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" alt="Night Coding" width="380" />
+  <img src="./212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" alt="Night Coding" width="100%" />
 </p>
 
 ### Tech Stack
