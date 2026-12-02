@@ -13,7 +13,7 @@ Developed chatbot systems integrated with business communication platforms.
 Built data analysis pipelines and workflow optimization tools.
 Developed production automation systems with Python, FastAPI, and third-party APIs.
 Built AI-driven content and business automation tools that reduced manual workload by 60%.
-Led the implementation of AI solutions for internal workflows, improving team efficiency.
+
 🚀 Projects
 WhatsApp Order Confirmation & Automation System
 
@@ -23,44 +23,7 @@ Sends order confirmation messages on WhatsApp automatically after every purchase
 Real-time order tracking dashboard (Flask + HTML/CSS) with 30-second auto-refresh.
 Evolution API deployed on Docker with PostgreSQL, handling webhook events for instant customer replies.
 Google Sheets used as a live database: reads orders, updates status, and tracks every customer interaction.
-AI Voice Agent (Inbound & Outbound Calling Assistant)
-
-Python Retell AI ElevenLabs FastAPI Webhooks
-
-Handles inbound and outbound business calls with human-like responses.
-Custom voice personas built with ElevenLabs.
-Automates follow-ups, query resolution, and call logging through webhook events.
-Outlook Email Automation Agent
-
-Python Microsoft Graph API FastAPI
-
-Monitors an Outlook inbox, parses emails, and downloads attachments automatically.
-Organizes files into folders by type, sender, and date.
-Cuts manual email processing time by automating repetitive inbox work.
-🔨 In Progress: Job Tracker API
-
-FastAPI PostgreSQL SQLAlchemy Alembic Docker
-
-A REST API for tracking internship and job applications, with JWT authentication, database migrations, tests, and Docker deployment. Built stage by stage with one Git branch per feature. View the repository
-
-🛠️ Tech Stack
-
-Languages Show Image Show Image Show Image
-
-Backend Show Image Show Image Show Image
-
-AI & LLMs Show Image Show Image Show Image Show Image
-
-Databases & DevOps Show Image Show Image Show Image Show Image
-
-Automation & Integrations Show Image Show Image Show Image
-
-WhatsApp / Evolution API · Webhook systems · Microsoft Graph API · Google Sheets API
-
-📚 Currently Learning
-Advanced FastAPI: authentication, async database access, testing, deployment
-PostgreSQL, SQLAlchemy, and Alembic migrations
-Machine Learning, Deep Learning, and NLP (BS AI coursework)
+AI Voice Agent (Inbound & Outbound Calling Assistant
 🎓 Education
 
 BS Artificial Intelligence, Sindh Madressatul Islam University, Karachi (ongoing)
