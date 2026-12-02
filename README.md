@@ -1,7 +1,8 @@
 <p align="center">
   <img src="./212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" alt="Night Coding" width="500" />
 </p>
-
+<h2 align="center">Hi 👋, I'm Moosa Ahmed</h2>
+<h3 align="center">A passionate AI/Backend Developer from Karachi, Pakistan</h3>
 ### Tech Stack
 <p align="left">
   <img src="./212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" alt="Python" height="48" />
